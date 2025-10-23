@@ -1,0 +1,54 @@
+<html>
+        <title>
+            Causas de la inmigración
+        </title>
+    <body bgcolor="EEF527">
+        <center>
+            <h3>
+                Causas de la inmigración
+            </h3>
+            <br>
+            <img src="-2.jpg"width="300"height"300"
+    </body >
+</html>
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<title>inmigración</title>
+</head>
+<body style="background-color:#ffffff; font-family:Arial;">
+
+<h1>inmigración</h1>
+
+<p>Factores económicos: La principal razón es la búsqueda de mejores oportunidades laborales y salarios más altos, especialmente para quienes provienen de países con altas tasas de desempleo o economías en crisis.</p>
+
+<P>Conflictos y persecución: La guerra, los conflictos armados, la violencia y la persecución política, religiosa o social obligan a la población civil a huir de sus países en busca de seguridad.</P>
+
+<p>Factores sociales y familiares: Las personas emigran para reunirse con sus familiares que ya residen en otros países o para buscar mejores oportunidades educativas.</p>
+
+<p>Desastres naturales o ambientales: Eventos como terremotos, maremotos, sequías o los efectos del cambio climático pueden desplazar a poblaciones enteras en busca de un nuevo hogar.</p>
+
+<P>Inseguridad: La violencia generalizada y la falta de seguridad en el país de origen son factores importantes que impulsan la migración.</p>
+
+<img src="-2.jpg" width="400">
+
+<h2>Información General</h2>
+<table border="1" align="center" cellpadding="10">
+<tr><th>Causa principal</th><th>Efecto</th><th>Solución</th></tr>
+<tr><td>mejores oportunidades laborales</td><td>mejor salaio</td><td>tener educacion</td></tr>
+<tr><td>salarios</td><td>mayor poblacion migratoria</td><td>mejorar el salario minimo</td></tr>
+<tr><td>el mal trato</td><td</td>uso de lugares reservados por la poblacion<td>no ser aprovechados con nuestra propia gente</td></tr>
+</table>
+
+<h3>Galería de Fotos</h3>
+<ul>
+  <li><img src="-2-1.jpg" width="200"></li>
+  <li><img src="-2-2.jpg" width="200"></li>
+  <li><img src="-2-3.jpg" width="200"></li>
+</ul>
+
+<p><a href="1.jpg">Regresar al INDEX</a></p>
+
+</body>
+</html>
